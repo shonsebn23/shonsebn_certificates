@@ -26,6 +26,9 @@ I enjoy building practical applications and learning how technology can solve re
 
 ## Featured Projects
 
+### Smart Laundry Management System
+Designed and delivered a full-stack laundry management platform featuring real-time order tracking, scheduling, and automated customer notifications. Reduced manual processing effort by an estimated 60%.
+
 ### FaceAttend — Face Recognition Attendance System
 A Flask and MySQL-based student attendance application that uses face recognition.
 
