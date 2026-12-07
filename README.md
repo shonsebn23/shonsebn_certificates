@@ -19,7 +19,6 @@ I enjoy building practical applications and learning how technology can solve re
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -27,14 +26,8 @@ I enjoy building practical applications and learning how technology can solve re
 
 ## Featured Projects
 
-### StudySpace — Student Productivity System
-A Flask and SQLite application designed to help students organize tasks, assignments, study preferences, and reminders.
-
 ### FaceAttend — Face Recognition Attendance System
 A Flask and MySQL-based student attendance application that uses face recognition.
-
-### Smart Cafe — Cafe Management System
-A Python Flask and MySQL project with separate Admin, Cafe Staff, and User modules to manage cafe operations.
 
 ## GitHub Stats
 
